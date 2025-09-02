@@ -1,0 +1,1 @@
+export default ()=> <div className='container'><h2>Telegram Mini App</h2><p>Укажи продакшн-URL этого проекта в BotFather → Web App/Menu Button.</p></div>
